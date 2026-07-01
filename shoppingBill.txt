@@ -1,0 +1,17 @@
+Item/s: Rubber band
+Price: 39.00
+Quantity: 5
+Total: 195.00Item/s: Hot wheels
+Price: 199.99
+Quantity: 6
+Total: 1199.94
+
+Item/s: Rubber band
+Price: LKR.39.99
+Quantity: 6
+Total: LKR.239.94
+
+Item/s: Hot wheel
+Price: LKR.89.69
+Quantity: 10
+Total: LKR.896.90
